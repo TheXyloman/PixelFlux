@@ -1,0 +1,12 @@
+dist
+node_modules
+.DS_Store
+pixelflux.db
+coverage
+storage/calendar-uploads/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+*.log
